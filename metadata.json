@@ -1,0 +1,6 @@
+{
+  "name": "Glynac — Wealth Management & Compliance Workspace",
+  "description": "Enterprise wealth management and regulatory compliance workspace featuring a Virtual Data Room, AI Compliance Assistant, Admin Console, and Visual Policy Tree Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
